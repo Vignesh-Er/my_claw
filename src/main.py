@@ -10,9 +10,13 @@ Upgraded with:
 
 from __future__ import annotations
 
+import sys
+import os
+# Ensure project root is in path for absolute imports
+sys.path.append(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
+
 import asyncio
 import logging
-import os
 from logging.handlers import RotatingFileHandler
 from pathlib import Path
 
