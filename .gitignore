@@ -1,0 +1,38 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# Virtual environment
+.venv/
+venv/
+
+# IDE
+.vscode/
+.idea/
+
+# Runtime state
+state/
+logs/
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Deployment Binaries & Large Files
+linux_deployment/
+LINUX_READY_BUNDLE/
+*.exe
+*.whl
+*.bin
+*.model
+*.weights
+*.pt
+*.pth
+*.zip
+*.tar.gz
+

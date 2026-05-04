@@ -1,0 +1,51 @@
+# Tier 1: Auto-execute (SAFE)
+auto_execute:
+  - ls
+  - cat
+  - head
+  - tail
+  - wc
+  - df
+  - du
+  - free
+  - uname
+  - whoami
+  - date
+  - find
+  - grep
+  - which
+  - echo
+  - pwd
+  - id
+  - hostname
+  - uptime
+  - lsblk
+  - nvidia-smi
+  - sensors
+
+# Tier 2: Require Human Approval (GATED)
+require_approval:
+  - mkdir
+  - cp
+  - mv
+  - chmod
+  - chown
+  - pip
+  - apt
+  - systemctl
+  - git
+  - python
+  - touch
+
+# Tier 3: Blocked (FORBIDDEN)
+blocked:
+  - rm
+  - dd
+  - mkfs
+  - fdisk
+  - iptables
+  - shutdown
+  - reboot
+  - sudo
+  - su
+  - passwd

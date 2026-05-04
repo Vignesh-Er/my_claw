@@ -1,0 +1,12 @@
+Importing
+[05/04/26 11:51:20] INFO     Loaded 4 knowledge tips.       knowledge_base.py:62
+Instantiating
+Init 1
+Init 2
+Init 3
+Init 4
+Body 1
+Body 2
+Body 3
+Body 4
+Body 5

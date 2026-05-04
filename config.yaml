@@ -1,0 +1,38 @@
+inference:
+  primary_model: "gemma4:e4b"
+  fallback_model: "qwen3:4b"
+  ollama_url: "http://localhost:11434"
+  context_window: 8192
+  temperature_tools: 0.1
+  temperature_planning: 0.5
+  max_retries: 3
+  streaming_enabled: true
+
+agent:
+  max_steps_simple: 15
+  max_steps_moderate: 30
+  max_steps_complex: 60
+  timeout_per_step: 60
+  enable_planner: true
+  enable_memory: true
+
+safety:
+  command_allowlist_path: "config/allowlist.yaml"
+  hitl_enabled: true
+  dry_run_mode: false
+  max_output_chars: 8000
+  resource_limit_cpu_seconds: 30
+  resource_limit_memory_mb: 512
+  auto_degrade_vram: true
+
+memory:
+  knowledge_base_path: "state/knowledge_base.jsonl"
+  embedding_model: "all-MiniLM-L6-v2"
+  similarity_threshold: 0.7
+  max_tips_per_query: 3
+
+ui:
+  show_thinking: true
+  show_observations: true
+  truncate_output: 1000
+  color_theme: "dark"
