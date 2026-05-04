@@ -2,6 +2,12 @@
 
 **MY_CLAW MAX PRO** is a production-grade, local autonomous execution engine designed specifically to operate safely and efficiently on hardware-constrained environments (such as machines with an RTX 3050 4GB GPU). 
 
+![Mission Control GUI](docs/mission_control_gui.png)
+*Figure 1: The Native Desktop Mission Control Dashboard.*
+
+![Terminal Mode](docs/terminal_mode.png)
+*Figure 2: Headless Terminal Mode with ReAct Reasoning.*
+
 It acts as an autonomous "Mission Control" capable of taking high-level user tasks, breaking them down into dependency-aware sub-goals, and executing them using an integrated arsenal of MCP-compliant tools—all while dynamically managing hardware constraints.
 
 ---
